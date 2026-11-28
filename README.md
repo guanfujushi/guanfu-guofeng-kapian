@@ -2,6 +2,21 @@
 
 **作者：观复居士 ·商务合作：13148728713；微信号：guanfujs**
 
+<p align="center">
+  <img src="assets/card_shanshui_sushi.png" width="30%" alt="demo card - shanshui theme">
+  <img src="assets/card_yuebai_wangwei.png" width="30%" alt="demo card - yuebai theme">
+  <img src="assets/card_nuanmi_quote.png" width="30%" alt="demo card - nuanmi theme">
+</p>
+<p align="center"><sub>All three cards above were rendered by this very engine — one command each, zero image assets, deterministic output.</sub></p>
+
+**Quick start** — one command, no dependencies:
+
+```bash
+python3 scripts/kapian.py "行到水穷处 坐看云起时" --from 王维
+```
+
+> Full series catalog (57 skills): [guanfujushi](https://github.com/guanfujushi/guanfujushi) · SkillHub marketplace: search **观复居士**
+
 > Chinese classical-style quote card generator — give it one sentence and it renders a minimal ink-wash card with five low-saturation themes, generous whitespace, thin-line frames and Song-style typography at 1080x1440 (3:4). Four layout variants (the featured one places the text in the upper third above layered mountain silhouettes). Reproducible paper-grain texture, deterministic seeded rendering. SVG output needs no dependencies; PNG via optional Pillow. Layout engine only — never rewrites your text.
 
 > 一句话 → 一张古典美学语录卡（1080×1440，3:4）
